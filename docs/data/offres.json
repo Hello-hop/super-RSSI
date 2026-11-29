@@ -1,7 +1,7 @@
 {
- "scan": "2026-11-28T17:16:42+00:00",
+ "scan": "2026-11-29T09:48:11+00:00",
  "incidents": [
-  "LI ISO 27001 France : HTTP Error 429: Too Many Requests"
+  "LI GRC remote : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
   {
