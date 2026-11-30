@@ -1,10 +1,45 @@
 {
- "scan": "2026-11-30T10:59:19+00:00",
+ "scan": "2026-11-30T21:47:55+00:00",
  "incidents": [
-  "LI RSSI Toulouse : HTTP Error 429: Too Many Requests",
-  "LI ISO 27001 France : HTTP Error 429: Too Many Requests"
+  "LI GRC Toulouse : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2026-11-30",
+   "source": "FW ISO 27001",
+   "titre": "Consultant GRC / Analyse de Risques Cybersécurité – Liège",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/consultant-cyber-securite/consultant-grc-analyse-de-risques-cybersecurite-liege",
+   "entreprise": "EMGS GROUP",
+   "extrait": "EMGS GROUP — Dès que possible · 6 mois renouvelable · 550-650 €⁄j · 2 à 5 ans d’expérience · Télétravail partiel · Liège, Belgique — Contexte de la mission Dans le cadre du renforcement de sa gouvernance en matière de cybersécurité, nous recherchons un Consult",
+   "toulouse": false,
+   "remote": false,
+   "remuneration": true,
+   "score": 4
+  },
+  {
+   "date": "2026-11-30",
+   "source": "FW Cyber Toulouse",
+   "titre": "Expert Data Leak Prevention (DLP) / Protection de la donnée (H/F)",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/expert-e-protection-donnees/expert-data-leak-prevention-dlp-protection-de-la-donnee-h-f",
+   "entreprise": "Signe +",
+   "extrait": "Signe + — 30/11/2026 · 6 mois renouvelable · 400-460 €⁄j · 5 à 10 ans d’expérience · Toulouse, Occitanie — Contexte de la mission Dans le cadre d’un projet de protection des données sensibles et de prévention des fuites d’informations , nous recherchons un Exp",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": false,
+   "score": 1
+  },
+  {
+   "date": "2026-11-30",
+   "source": "LI AppSec remote",
+   "titre": "Expert en sécurité des développements mobile et Web (F/H)",
+   "lien": "https://fr.linkedin.com/jobs/view/expert-en-s%C3%A9curit%C3%A9-des-d%C3%A9veloppements-mobile-et-web-f-h-at-bpce-solutions-informatiques-4480073242",
+   "entreprise": "BPCE Solutions informatiques",
+   "extrait": "BPCE Solutions informatiques · Villeneuve-d'Ascq",
+   "toulouse": false,
+   "remote": true,
+   "remuneration": null,
+   "score": 0
+  },
   {
    "date": "2026-11-30",
    "source": "LI Sécurité applicative remote",
