@@ -1,10 +1,22 @@
 {
- "scan": "2026-11-29T17:18:12+00:00",
+ "scan": "2026-11-30T10:59:19+00:00",
  "incidents": [
-  "LI GRC Toulouse : HTTP Error 429: Too Many Requests",
-  "LI GRC remote : HTTP Error 429: Too Many Requests"
+  "LI RSSI Toulouse : HTTP Error 429: Too Many Requests",
+  "LI ISO 27001 France : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2026-11-30",
+   "source": "LI Sécurité applicative remote",
+   "titre": "Senior Application Security Engineer",
+   "lien": "https://fr.linkedin.com/jobs/view/senior-application-security-engineer-at-happyrobot-4490922075",
+   "entreprise": "HappyRobot",
+   "extrait": "HappyRobot · France",
+   "toulouse": false,
+   "remote": true,
+   "remuneration": null,
+   "score": 5
+  },
   {
    "date": "2026-11-28",
    "source": "LI RSSI Toulouse",
