@@ -1,9 +1,31 @@
 {
- "scan": "2026-11-30T21:47:55+00:00",
- "incidents": [
-  "LI GRC Toulouse : HTTP Error 429: Too Many Requests"
- ],
+ "scan": "2026-12-01T18:33:02+00:00",
+ "incidents": [],
  "offres": [
+  {
+   "date": "2026-12-01",
+   "source": "FW Sécu Toulouse",
+   "titre": "Consultant Cybersécurité Aéronautique / Product Security",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-en-cyber-securite/ingenieur-cybersecurite-produit-aeronautique-h-f",
+   "entreprise": "",
+   "extrait": "Dès que possible · 40k-55k €⁄an · 2 à 5 ans d’expérience · Télétravail partiel · Toulouse, Occitanie — Dans le cadre du développement de nos activités aéronautiques, nous recherchons un(e) Ingénieur Cybersécurité Produit afin d'intervenir sur des systèmes emba",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": false,
+   "score": 3
+  },
+  {
+   "date": "2026-12-01",
+   "source": "LI Security Analyst remote",
+   "titre": "Analyste Cybersécurité – SOC / Détection & Réponse (H/F)",
+   "lien": "https://fr.linkedin.com/jobs/view/analyste-cybers%C3%A9curit%C3%A9-%E2%80%93-soc-d%C3%A9tection-r%C3%A9ponse-h-f-at-keyrus-4496782044",
+   "entreprise": "Keyrus",
+   "extrait": "Keyrus — Levallois-Perret — <strong>Contexte<br><br></strong>OPSKY, filiale du groupe Keyrus, est une ESN spécialisée dans la <strong>cybersécurité et</strong> <strong>l'</strong><strong>infrastructure IT.<br",
+   "toulouse": false,
+   "remote": true,
+   "remuneration": null,
+   "score": 1
+  },
   {
    "date": "2026-11-30",
    "source": "FW ISO 27001",
