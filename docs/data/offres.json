@@ -1,9 +1,19 @@
 {
- "scan": "2026-12-02T06:19:06+00:00",
- "incidents": [
-  "LI AppSec remote : HTTP Error 429: Too Many Requests"
- ],
+ "scan": "2026-12-02T23:47:13+00:00",
+ "incidents": [],
  "offres": [
+  {
+   "date": "2026-12-02",
+   "source": "LI RSSI Toulouse",
+   "titre": "Directeur·ice",
+   "lien": "https://fr.linkedin.com/jobs/view/directeur%C2%B7ice-at-r%C3%A9seau-compost-citoyen-4497649802",
+   "entreprise": "Réseau Compost Citoyen",
+   "extrait": "Réseau Compost Citoyen — Toulouse — La structure :<p>Le Réseau Compost Citoyen (RCC) est une association nationale qui a pour objet principal de <strong>rassembler</strong> les acteurs du compostage de proximité, de ",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 2
+  },
   {
    "date": "2026-12-01",
    "source": "FW Sécu Toulouse",
