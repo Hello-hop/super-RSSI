@@ -1,7 +1,31 @@
 {
- "scan": "2026-12-02T23:47:13+00:00",
+ "scan": "2026-12-03T10:50:34+00:00",
  "incidents": [],
  "offres": [
+  {
+   "date": "2026-12-03",
+   "source": "FW ISO 27001",
+   "titre": "Information security office (H/F)",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/architecte-systeme-et-reseau/information-security-office-h-f",
+   "entreprise": "Insitoo Freelances",
+   "extrait": "Insitoo Freelances — 31/12/2026 · 12 mois · 600-748 €⁄j · > 10 ans d’expérience · Bruxelles, Bruxelles-Capitale, Belgique — Basée à Lille, Lyon, Nantes, Grenoble, Marseille, Paris et Bruxelles, Insitoo Freelances est une société du groupe Insitoo, spécialisée ",
+   "toulouse": false,
+   "remote": false,
+   "remuneration": true,
+   "score": 4
+  },
+  {
+   "date": "2026-12-03",
+   "source": "LI RSSI Toulouse",
+   "titre": "Correspondant régional - RMC (F/H)",
+   "lien": "https://fr.linkedin.com/jobs/view/correspondant-r%C3%A9gional-rmc-f-h-at-rmc-info-talk-sport-4498123619",
+   "entreprise": "RMC Info Talk Sport",
+   "extrait": "RMC Info Talk Sport — Toulouse — <p>Rattaché·e à la <strong>Direction de la rédaction de RMC</strong>, le·la Correspondant·e régional·e bimédia assure la couverture journalistique de l’actualité sur une zone géogr",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 1
+  },
   {
    "date": "2026-12-02",
    "source": "LI RSSI Toulouse",
