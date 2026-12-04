@@ -1,6 +1,9 @@
 {
- "scan": "2026-12-04T02:49:46+00:00",
- "incidents": [],
+ "scan": "2026-12-04T17:33:24+00:00",
+ "incidents": [
+  "LI RSSI Toulouse : HTTP Error 429: Too Many Requests",
+  "LI Security Analyst remote : HTTP Error 429: Too Many Requests"
+ ],
  "offres": [
   {
    "date": "2026-12-04",
