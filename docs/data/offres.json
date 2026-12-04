@@ -1,7 +1,43 @@
 {
- "scan": "2026-12-03T10:50:34+00:00",
+ "scan": "2026-12-04T02:49:46+00:00",
  "incidents": [],
  "offres": [
+  {
+   "date": "2026-12-04",
+   "source": "LI GRC Toulouse",
+   "titre": "Consultant GRC Cybersécurité - H/F",
+   "lien": "https://fr.linkedin.com/jobs/view/consultant-grc-cybers%C3%A9curit%C3%A9-h-f-at-thales-4498152774",
+   "entreprise": "Thales",
+   "extrait": "Thales — Toulouse — Chez Thales, nous sommes fiers de travailler ensemble pour imaginer des solutions innovantes qui contribuent à construire un avenir plus sûr, plus vert et plus inclusif. Un avenir ",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 4
+  },
+  {
+   "date": "2026-12-04",
+   "source": "LI GRC Toulouse",
+   "titre": "Airbus Protect - Senior Cybersecurity Governance Consultant (All Gender)",
+   "lien": "https://fr.linkedin.com/jobs/view/airbus-protect-senior-cybersecurity-governance-consultant-all-gender-at-airbus-protect-4496721214",
+   "entreprise": "Airbus Protect",
+   "extrait": "Airbus Protect · Toulouse et périphérie",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 2
+  },
+  {
+   "date": "2026-12-04",
+   "source": "LI GRC remote",
+   "titre": "Consultant Cybersécurité GRC & Résilience Confirmé - F/H",
+   "lien": "https://fr.linkedin.com/jobs/view/consultant-cybers%C3%A9curit%C3%A9-grc-r%C3%A9silience-confirm%C3%A9-f-h-at-thales-4498145943",
+   "entreprise": "Thales",
+   "extrait": "Thales — Vélizy-Villacoublay — Chez Thales, nous sommes fiers de travailler ensemble pour imaginer des solutions innovantes qui contribuent à construire un avenir plus sûr, plus vert et plus inclusif. Un avenir ",
+   "toulouse": false,
+   "remote": true,
+   "remuneration": null,
+   "score": 4
+  },
   {
    "date": "2026-12-03",
    "source": "FW ISO 27001",
