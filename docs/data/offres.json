@@ -1,10 +1,33 @@
 {
- "scan": "2026-12-04T17:33:24+00:00",
+ "scan": "2026-12-05T10:07:27+00:00",
  "incidents": [
-  "LI RSSI Toulouse : HTTP Error 429: Too Many Requests",
-  "LI Security Analyst remote : HTTP Error 429: Too Many Requests"
+  "LI Sécurité applicative remote : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2026-12-05",
+   "source": "FW ISO 27001",
+   "titre": "Architecte SI transverse senior / Architecte d’entreprise",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/architecte-dentreprise-urbaniste-si/architecte-si-transverse-senior-architecte-d-entreprise",
+   "entreprise": "MITEM",
+   "extrait": "MITEM — Dès que possible · 1 an · 400-550 €⁄j · 5 à 10 ans d’expérience · Montargis, Centre-Val de Loire — Priorité : préparer la conformité ISO 27001 sur les aspects architecture, actifs, flux, documentation et preuves d’audit, en collaboration avec le RSSI. ",
+   "toulouse": false,
+   "remote": false,
+   "remuneration": true,
+   "score": 4
+  },
+  {
+   "date": "2026-12-05",
+   "source": "LI RSSI Toulouse",
+   "titre": "CDI - Responsable Sureté Fonctionnelle Logicielle AutoSAR (F/H)",
+   "lien": "https://fr.linkedin.com/jobs/view/cdi-responsable-suret%C3%A9-fonctionnelle-logicielle-autosar-f-h-at-stmicroelectronics-france-4491734166",
+   "entreprise": "STMicroelectronics France",
+   "extrait": "STMicroelectronics France · Toulouse",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 1
+  },
   {
    "date": "2026-12-04",
    "source": "LI GRC Toulouse",
