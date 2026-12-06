@@ -1,9 +1,21 @@
 {
- "scan": "2026-12-05T17:37:35+00:00",
+ "scan": "2026-12-06T09:50:38+00:00",
  "incidents": [
-  "LI GRC Toulouse : HTTP Error 429: Too Many Requests"
+  "LI Security Analyst remote : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2026-12-06",
+   "source": "LI RSSI Toulouse",
+   "titre": "Éducateur de jeunes enfants (H/F) – CDI – Toulouse (31)",
+   "lien": "https://fr.linkedin.com/jobs/view/%C3%A9ducateur-de-jeunes-enfants-h-f-%E2%80%93-cdi-%E2%80%93-toulouse-31-at-ifrass-4478460747",
+   "entreprise": "IFRASS",
+   "extrait": "IFRASS · Toulouse",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 1
+  },
   {
    "date": "2026-12-05",
    "source": "FW ISO 27001",
