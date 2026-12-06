@@ -1,6 +1,7 @@
 {
- "scan": "2026-12-06T09:50:38+00:00",
+ "scan": "2026-12-06T17:34:28+00:00",
  "incidents": [
+  "LI GRC Toulouse : HTTP Error 429: Too Many Requests",
   "LI Security Analyst remote : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
