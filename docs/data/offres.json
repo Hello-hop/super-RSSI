@@ -1,8 +1,6 @@
 {
- "scan": "2026-12-07T22:17:25+00:00",
- "incidents": [
-  "LI GRC remote : HTTP Error 429: Too Many Requests"
- ],
+ "scan": "2026-12-08T12:47:56+00:00",
+ "incidents": [],
  "offres": [
   {
    "date": "2026-12-07",
