@@ -1,7 +1,21 @@
 {
- "scan": "2026-12-08T12:47:56+00:00",
- "incidents": [],
+ "scan": "2026-12-08T21:01:33+00:00",
+ "incidents": [
+  "LI ISO 27001 France : HTTP Error 429: Too Many Requests"
+ ],
  "offres": [
+  {
+   "date": "2026-12-08",
+   "source": "FW ISO 27001",
+   "titre": "ISO 27001",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/autre/responsable-securite-expert-cybersecurite",
+   "entreprise": "",
+   "extrait": "Dès que possible · 18 mois · 20k-40k €⁄an, 400-600 €⁄j · 5 à 10 ans d’expérience · Télétravail partiel · Niort, Nouvelle-Aquitaine — Au sein de la direction sécurité de notre client, vous assurez le pilotage de la sécurité d'un portefeuille d'applications et a",
+   "toulouse": false,
+   "remote": false,
+   "remuneration": true,
+   "score": 4
+  },
   {
    "date": "2026-12-07",
    "source": "LI ISO 27001 France",
