@@ -1,10 +1,33 @@
 {
- "scan": "2026-12-09T14:11:02+00:00",
+ "scan": "2026-12-09T23:47:38+00:00",
  "incidents": [
-  "LI ISO 27001 France : HTTP Error 429: Too Many Requests",
-  "LI GRC remote : HTTP Error 429: Too Many Requests"
+  "LI GRC Toulouse : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2026-12-09",
+   "source": "FW ISO 27001",
+   "titre": "Expert Homologation Sécurité / Security Accreditation Expert (H/F)",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/administrateur-securite/expert-homologation-securite-security-accreditation-expert-h-f",
+   "entreprise": "Signe +",
+   "extrait": "Signe + — Dès que possible · 12 mois · Paris, France — Contexte de la mission Dans le cadre d'un programme international d'envergure dans le secteur de la défense, nous recherchons un Expert en Homologation de Sécurité pour accompagner",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 2
+  },
+  {
+   "date": "2026-12-09",
+   "source": "FW ISO 27001",
+   "titre": "Expert Cybersécurité GRC",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/consultant-cyber-securite/expert-cybersecurite-grc-10",
+   "entreprise": "Signe +",
+   "extrait": "Signe + — Dès que possible · 12 mois · > 10 ans d’expérience · Paris, France — Dans le cadre d'un programme international d'envergure dans le secteur de la défense, nous recherchons un Expert Cybersécurité GRC pour accompagner la sécurisation d'une infrastruc",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 4
+  },
   {
    "date": "2026-12-09",
    "source": "FW ISO 27001",
