@@ -1,11 +1,43 @@
 {
- "scan": "2026-12-14T00:20:06+00:00",
- "incidents": [
-  "LI Security Analyst remote : HTTP Error 429: Too Many Requests",
-  "LI AppSec remote : HTTP Error 429: Too Many Requests",
-  "LI Sécurité applicative remote : HTTP Error 429: Too Many Requests"
- ],
+ "scan": "2026-12-14T16:48:44+00:00",
+ "incidents": [],
  "offres": [
+  {
+   "date": "2026-12-14",
+   "source": "FW ISO 27001",
+   "titre": "Nantes – Pilotage certification ISO 27001",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/autre/nantes-pilotage-certification-iso-27001-facturation-electronique",
+   "entreprise": "",
+   "extrait": "Dès que possible · 3 mois renouvelable · 40k-45k €⁄an, 400-550 €⁄j · Nantes, Pays de la Loire — Dans le cadre du développement d'une solution de facturation électronique destinée aux PME et ETI, nous recherchons un Consultant Cybersécurité confirmé pour pilote",
+   "toulouse": false,
+   "remote": false,
+   "remuneration": true,
+   "score": 5
+  },
+  {
+   "date": "2026-12-14",
+   "source": "FW ISO 27001",
+   "titre": "Consultant(e) GRC Sécurité des SI ( ISO 27001",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/administrateur-securite/consultant-e-grc-securite-des-si-iso-27001-nis2-dora",
+   "entreprise": "",
+   "extrait": "03/01/2027 · 1 an renouvelable · 45k-60k €⁄an, 400-500 €⁄j · 2 à 5 ans d’expérience · La Défense, Île-de-France — Contexte de la mission : Au sein d'une Business Unit d'un grand groupe opérant des plateformes cloud, des solutions SaaS et des services de confia",
+   "toulouse": false,
+   "remote": false,
+   "remuneration": false,
+   "score": 4
+  },
+  {
+   "date": "2026-12-14",
+   "source": "FW Cyber Toulouse",
+   "titre": "OSSI / Officier de Sécurité Systemes d'Informations (H/F)",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/administrateur-securite/ossi-officier-de-securite-systemes-d-informations-h-f",
+   "entreprise": "",
+   "extrait": "03/01/2027 · 12 mois · 60k-70k €⁄an, 500-600 €⁄j · 5 à 10 ans d’expérience · Télétravail partiel · Toulouse, Occitanie — Notre client, groupe industriel en forte croissance et engagé dans une démarche continue d'innovation, recherche son futur Officier de Sécu",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": true,
+   "score": 5
+  },
   {
    "date": "2026-12-12",
    "source": "LI RSSI Toulouse",
