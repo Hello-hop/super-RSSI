@@ -1,11 +1,33 @@
 {
- "scan": "2026-12-15T05:52:55+00:00",
+ "scan": "2026-12-15T21:09:21+00:00",
  "incidents": [
-  "LI GRC Toulouse : HTTP Error 429: Too Many Requests",
-  "LI ISO 27001 France : HTTP Error 429: Too Many Requests",
-  "LI GRC remote : HTTP Error 429: Too Many Requests"
+  "LI GRC Toulouse : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2026-12-15",
+   "source": "FW ISO 27001",
+   "titre": "Business Security Officer",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/business-analyst/business-security-officer",
+   "entreprise": "Groupe Aptenia",
+   "extrait": "Groupe Aptenia — Dès que possible · 12 mois renouvelable · 600-800 €⁄j · 2 à 5 ans d’expérience · Télétravail partiel · Bruxelles, Bruxelles-Capitale, Belgique — We are looking for a highly skilled and experienced Business Security Officer to join a team of ex",
+   "toulouse": false,
+   "remote": false,
+   "remuneration": true,
+   "score": 5
+  },
+  {
+   "date": "2026-12-15",
+   "source": "FW Sécu Toulouse",
+   "titre": "Consultant Tufin",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/consultant/consultant-tufin",
+   "entreprise": "STHREE SAS",
+   "extrait": "STHREE SAS — 03/01/2027 · 6 mois renouvelable · 400-500 €⁄j · 2 à 5 ans d’expérience · Télétravail partiel · Toulouse, Occitanie — Bonjour, Je suis à la recherche d’un Consultant Tufin : Missions principales : Reprendre et valider l’administration de la soluti",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": false,
+   "score": 3
+  },
   {
    "date": "2026-12-14",
    "source": "FW ISO 27001",
