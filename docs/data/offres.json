@@ -1,10 +1,24 @@
 {
- "scan": "2026-12-17T08:01:04+00:00",
+ "scan": "2026-12-17T15:30:27+00:00",
  "incidents": [
-  "LI RSSI Toulouse : HTTP Error 429: Too Many Requests",
-  "LI GRC remote : HTTP Error 429: Too Many Requests"
+  "HW RSSI Occitanie : HTTP Error 403: Forbidden",
+  "HW Conformité Occitanie : HTTP Error 403: Forbidden",
+  "HW RSSI national : HTTP Error 403: Forbidden",
+  "LI GRC Toulouse : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2026-12-17",
+   "source": "FW ISO 27001",
+   "titre": "Business Security Officer",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/business-analyst/business-security-officer-1",
+   "entreprise": "LeHibou",
+   "extrait": "LeHibou — Dès que possible · 12 mois renouvelable · €700⁄j · 2 à 5 ans d’expérience · Télétravail partiel · Linkebeek, Brabant flamand, Belgique — Notre client dans le secteur Énergie et ressources naturelles recherche un/une Business Security Officer H/F Desc",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 4
+  },
   {
    "date": "2026-12-16",
    "source": "LI RSSI Toulouse",
