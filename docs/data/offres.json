@@ -1,13 +1,48 @@
 {
- "scan": "2026-12-18T15:30:15+00:00",
+ "scan": "2026-12-19T07:24:38+00:00",
  "incidents": [
   "HW RSSI Occitanie : HTTP Error 403: Forbidden",
   "HW Conformité Occitanie : HTTP Error 403: Forbidden",
   "HW RSSI national : HTTP Error 403: Forbidden",
-  "LI RSSI Toulouse : HTTP Error 429: Too Many Requests",
-  "LI GRC remote : HTTP Error 429: Too Many Requests"
+  "LI Security Analyst remote : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2026-12-19",
+   "source": "LI GRC Toulouse",
+   "titre": "Consultant GRC H/F",
+   "lien": "https://fr.linkedin.com/jobs/view/consultant-grc-h-f-at-devoteam-cyber-trust-4501243692",
+   "entreprise": "Devoteam | Cyber Trust",
+   "extrait": "Devoteam | Cyber Trust · Toulouse",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 2
+  },
+  {
+   "date": "2026-12-19",
+   "source": "LI GRC Toulouse",
+   "titre": "ESTREEM - Senior Cyber & IT Risk Analyst - H/F",
+   "lien": "https://fr.linkedin.com/jobs/view/estreem-senior-cyber-it-risk-analyst-h-f-at-bnp-paribas-4504167542",
+   "entreprise": "BNP Paribas",
+   "extrait": "BNP Paribas — Toulouse — <strong>POUR POSTULER A CETTE ANNONCE: merci de réaliser votre candidature directement sur le site ESTREEM &gt; https://estreem.teamtailor.com/<br><br></strong>Estreem : la nouvell",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 4
+  },
+  {
+   "date": "2026-12-19",
+   "source": "LI GRC remote",
+   "titre": "Spécialiste Cybersécurité GRC & NIS2",
+   "lien": "https://fr.linkedin.com/jobs/view/sp%C3%A9cialiste-cybers%C3%A9curit%C3%A9-grc-nis2-at-women-in-tech-meli-consulting-4504134640",
+   "entreprise": "Women in tech - Meli Consulting",
+   "extrait": "Women in tech - Meli Consulting — Rennes — <p>Nous recherchons une Consultante Senior en Gouvernance, Risques et Conformité (GRC), spécialisée en NIS2, pour accompagner notre client dans la structuration et le déploiement d",
+   "toulouse": false,
+   "remote": true,
+   "remuneration": null,
+   "score": 4
+  },
   {
    "date": "2026-12-18",
    "source": "LI Sécurité applicative remote",
