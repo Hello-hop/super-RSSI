@@ -1,11 +1,23 @@
 {
- "scan": "2026-12-20T14:58:04+00:00",
+ "scan": "2026-12-21T08:21:44+00:00",
  "incidents": [
   "HW RSSI Occitanie : HTTP Error 403: Forbidden",
   "HW Conformité Occitanie : HTTP Error 403: Forbidden",
   "HW RSSI national : HTTP Error 403: Forbidden"
  ],
  "offres": [
+  {
+   "date": "2026-12-21",
+   "source": "LI Sécurité applicative remote",
+   "titre": "Lead VOC AppSec (H/F)",
+   "lien": "https://fr.linkedin.com/jobs/view/lead-voc-appsec-h-f-at-devoteam-cyber-trust-4431931218",
+   "entreprise": "Devoteam | Cyber Trust",
+   "extrait": "Devoteam | Cyber Trust · Levallois-Perret",
+   "toulouse": false,
+   "remote": true,
+   "remuneration": null,
+   "score": 5
+  },
   {
    "date": "2026-12-19",
    "source": "LI GRC Toulouse",
