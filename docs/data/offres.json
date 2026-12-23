@@ -1,10 +1,10 @@
 {
- "scan": "2026-12-23T08:16:17+00:00",
+ "scan": "2026-12-23T16:06:48+00:00",
  "incidents": [
   "HW RSSI Occitanie : HTTP Error 403: Forbidden",
   "HW Conformité Occitanie : HTTP Error 403: Forbidden",
   "HW RSSI national : HTTP Error 403: Forbidden",
-  "LI GRC Toulouse : HTTP Error 429: Too Many Requests"
+  "LI AppSec remote : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
   {
