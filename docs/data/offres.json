@@ -1,11 +1,23 @@
 {
- "scan": "2026-12-24T08:15:12+00:00",
+ "scan": "2026-12-24T16:00:45+00:00",
  "incidents": [
   "HW RSSI Occitanie : HTTP Error 403: Forbidden",
   "HW Conformité Occitanie : HTTP Error 403: Forbidden",
   "HW RSSI national : HTTP Error 403: Forbidden"
  ],
  "offres": [
+  {
+   "date": "2026-12-24",
+   "source": "FW Cyber Toulouse",
+   "titre": "Expert Cybersécurité",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/consultant-cyber-securite/expert-cybersecurite-conformite-dora-nis2-h-f",
+   "entreprise": "Insitoo Freelances",
+   "extrait": "Insitoo Freelances — Dès que possible · 2 ans · 645-670 €⁄j · 5 à 10 ans d’expérience · Toulouse, Occitanie — Basée à Lille, Lyon, Nantes, Grenoble, Marseille, Paris et Bruxelles, Insitoo Freelances est une société du groupe Insitoo, spécialisée dans le placem",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": true,
+   "score": 4
+  },
   {
    "date": "2026-12-24",
    "source": "LI RSSI Toulouse",
