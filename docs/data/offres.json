@@ -1,12 +1,47 @@
 {
- "scan": "2026-12-23T16:06:48+00:00",
+ "scan": "2026-12-24T08:15:12+00:00",
  "incidents": [
   "HW RSSI Occitanie : HTTP Error 403: Forbidden",
   "HW Conformité Occitanie : HTTP Error 403: Forbidden",
-  "HW RSSI national : HTTP Error 403: Forbidden",
-  "LI AppSec remote : HTTP Error 429: Too Many Requests"
+  "HW RSSI national : HTTP Error 403: Forbidden"
  ],
  "offres": [
+  {
+   "date": "2026-12-24",
+   "source": "LI RSSI Toulouse",
+   "titre": "Architecte Technique Cybersécurité (F/H) - Domaine DSI",
+   "lien": "https://fr.linkedin.com/jobs/view/architecte-technique-cybers%C3%A9curit%C3%A9-f-h-domaine-dsi-at-free-work-4503832272",
+   "entreprise": "Free-Work",
+   "extrait": "Free-Work — Balma · 45k€/an — <strong>A LIRE ATTENTIVEMENT AVANT DE POSTULER ⬇<br><br></strong>🏠 <strong>1</strong> jour de télétravail / semaine<strong> - </strong>📍 Toulouse<strong> - </strong>🛠 Au moins 2 an",
+   "toulouse": false,
+   "remote": false,
+   "remuneration": false,
+   "score": 3
+  },
+  {
+   "date": "2026-12-24",
+   "source": "LI RSSI Toulouse",
+   "titre": "Responsable environnement - Biodiversité et veille réglementaire",
+   "lien": "https://fr.linkedin.com/jobs/view/responsable-environnement-biodiversit%C3%A9-et-veille-r%C3%A9glementaire-at-groupe-sncf-4504424155",
+   "entreprise": "Groupe SNCF",
+   "extrait": "Groupe SNCF · Toulouse",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 1
+  },
+  {
+   "date": "2026-12-24",
+   "source": "LI RSSI Toulouse",
+   "titre": "Responsable Informatique (H/F)",
+   "lien": "https://fr.linkedin.com/jobs/view/responsable-informatique-h-f-at-approach-people-recruitment-4501990214",
+   "entreprise": "Approach People Recruitment",
+   "extrait": "Approach People Recruitment — Toulouse · 65k€/an — <p>Responsable IT – Infrastructure &amp; Cybersécurité (H/F) – Toulouse / Blagnac</p><p><br></p><p>Vous êtes issu des systèmes et réseaux et souhaitez prendre la responsabilité d’u",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": true,
+   "score": 3
+  },
   {
    "date": "2026-12-22",
    "source": "FW ISO 27001",
