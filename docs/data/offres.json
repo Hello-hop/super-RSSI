@@ -1,12 +1,24 @@
 {
- "scan": "2026-12-25T08:32:12+00:00",
+ "scan": "2026-12-25T16:05:47+00:00",
  "incidents": [
   "HW RSSI Occitanie : HTTP Error 403: Forbidden",
   "HW Conformité Occitanie : HTTP Error 403: Forbidden",
   "HW RSSI national : HTTP Error 403: Forbidden",
-  "LI GRC remote : HTTP Error 429: Too Many Requests"
+  "LI ISO 27001 France : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2026-12-25",
+   "source": "LI GRC remote",
+   "titre": "Consultant(e) Cybersécurité – GRC / Risk Management (F/H)",
+   "lien": "https://fr.linkedin.com/jobs/view/consultant-e-cybers%C3%A9curit%C3%A9-%E2%80%93-grc-risk-management-f-h-at-darwin-partners-4503228213",
+   "entreprise": "Darwin Partners",
+   "extrait": "Darwin Partners — Lyon et périphérie — <p><strong><em>Rejoignez l'aventure Darwin Partners !</em></strong></p><p><br></p><p>🧩 Darwin Partners, un véritable partenaire de carrière 🧩</p><p><br></p><p>Chez Darwin Partners,",
+   "toulouse": false,
+   "remote": true,
+   "remuneration": null,
+   "score": 3
+  },
   {
    "date": "2026-12-24",
    "source": "FW Cyber Toulouse",
