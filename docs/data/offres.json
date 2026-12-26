@@ -1,11 +1,36 @@
 {
- "scan": "2026-12-26T08:06:30+00:00",
+ "scan": "2026-12-26T15:26:34+00:00",
  "incidents": [
   "HW RSSI Occitanie : HTTP Error 403: Forbidden",
   "HW Conformité Occitanie : HTTP Error 403: Forbidden",
-  "HW RSSI national : HTTP Error 403: Forbidden"
+  "HW RSSI national : HTTP Error 403: Forbidden",
+  "LI AppSec remote : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2026-12-26",
+   "source": "LI RSSI Toulouse",
+   "titre": "Chargé(e) de conformité DORA",
+   "lien": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-de-conformit%C3%A9-dora-at-mutuelle-pr%C3%A9vifrance-4491940129",
+   "entreprise": "Mutuelle Prévifrance",
+   "extrait": "Mutuelle Prévifrance — Toulouse — <p><strong>La Mutuelle Prévifrance</strong> (286 millions d'euros de chiffre d’affaires, près de 410 000 personnes protégées dont 14 000 entreprises) fait partie des acteurs majeur",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 3
+  },
+  {
+   "date": "2026-12-26",
+   "source": "LI RSSI Toulouse",
+   "titre": "Manager en Gestion Privée H/F/X",
+   "lien": "https://fr.linkedin.com/jobs/view/manager-en-gestion-priv%C3%A9e-h-f-x-at-rydge-conseil-4498167244",
+   "entreprise": "RYDGE Conseil",
+   "extrait": "RYDGE Conseil — Toulouse — <p>Rydge Gestion Privée accompagne les dirigeants, associés et entrepreneurs dans la gestion et le développement de leur patrimoine. Nos équipes interviennent sur les enjeux d'inve",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 2
+  },
   {
    "date": "2026-12-26",
    "source": "FW Cyber Toulouse",
