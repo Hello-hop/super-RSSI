@@ -1,12 +1,23 @@
 {
- "scan": "2026-12-26T15:26:34+00:00",
+ "scan": "2026-12-27T08:07:56+00:00",
  "incidents": [
   "HW RSSI Occitanie : HTTP Error 403: Forbidden",
   "HW Conformité Occitanie : HTTP Error 403: Forbidden",
-  "HW RSSI national : HTTP Error 403: Forbidden",
-  "LI AppSec remote : HTTP Error 429: Too Many Requests"
+  "HW RSSI national : HTTP Error 403: Forbidden"
  ],
  "offres": [
+  {
+   "date": "2026-12-27",
+   "source": "LI RSSI Toulouse",
+   "titre": "Conseiller (ère) en Economie Familiale et Sociale (H/F)",
+   "lien": "https://fr.linkedin.com/jobs/view/conseiller-%C3%A8re-en-economie-familiale-et-sociale-h-f-4503391031",
+   "entreprise": "Toulouse Soyez un des premiers candidats il y a 1 semaine",
+   "extrait": "Toulouse Soyez un des premiers candidats il y a 1 semaine · Toulouse",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 1
+  },
   {
    "date": "2026-12-26",
    "source": "LI RSSI Toulouse",
