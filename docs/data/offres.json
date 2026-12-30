@@ -1,14 +1,23 @@
 {
- "scan": "2026-12-29T16:53:45+00:00",
+ "scan": "2026-12-30T08:58:08+00:00",
  "incidents": [
   "HW RSSI Occitanie : HTTP Error 403: Forbidden",
   "HW Conformité Occitanie : HTTP Error 403: Forbidden",
-  "HW RSSI national : HTTP Error 403: Forbidden",
-  "LI RSSI Toulouse : HTTP Error 429: Too Many Requests",
-  "LI GRC Toulouse : HTTP Error 429: Too Many Requests",
-  "LI Sécurité applicative remote : HTTP Error 429: Too Many Requests"
+  "HW RSSI national : HTTP Error 403: Forbidden"
  ],
  "offres": [
+  {
+   "date": "2026-12-30",
+   "source": "LI AppSec remote",
+   "titre": "Expert Cybersécurité Applicative - DevSecOps (SAST, SCA, IAST)",
+   "lien": "https://fr.linkedin.com/jobs/view/expert-cybers%C3%A9curit%C3%A9-applicative-devsecops-sast-sca-iast-at-free-work-4505333935",
+   "entreprise": "Free-Work",
+   "extrait": "Free-Work — Paris — Dans le cadre du renforcement d'une équipe de sécurité applicative, le bénéficiaire recherche un expert capable d'accompagner les entités du groupe dans l'intégration de la sécurit",
+   "toulouse": false,
+   "remote": true,
+   "remuneration": null,
+   "score": 5
+  },
   {
    "date": "2026-12-28",
    "source": "LI RSSI Toulouse",
