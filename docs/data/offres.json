@@ -1,11 +1,24 @@
 {
- "scan": "2026-12-30T08:58:08+00:00",
+ "scan": "2026-12-30T16:42:22+00:00",
  "incidents": [
   "HW RSSI Occitanie : HTTP Error 403: Forbidden",
   "HW Conformité Occitanie : HTTP Error 403: Forbidden",
-  "HW RSSI national : HTTP Error 403: Forbidden"
+  "HW RSSI national : HTTP Error 403: Forbidden",
+  "LI GRC Toulouse : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2026-12-30",
+   "source": "FW ISO 27001",
+   "titre": "Responsable des programmes de conformité et de certification Cyber / Cyber Program Director",
+   "lien": "https://www.free-work.com/fr/tech-it/job-mission/responsable-infrastructures-production/responsable-des-programmes-de-conformite-et-de-certification-cyber-cyber-program-director",
+   "entreprise": "LeHibou",
+   "extrait": "LeHibou — Dès que possible · 6 mois renouvelable · 575 €⁄j · > 10 ans d’expérience · Télétravail partiel · Nantes, Pays de la Loire — Notre client dans le secteur Infrastructure, BTP et matériaux de construction recherche un/une Responsable des programmes de c",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": true,
+   "score": 5
+  },
   {
    "date": "2026-12-30",
    "source": "LI AppSec remote",
