@@ -1,13 +1,27 @@
 {
- "scan": "2027-01-01T09:16:15+00:00",
+ "scan": "2027-01-01T17:01:06+00:00",
  "incidents": [
   "HW RSSI Occitanie : HTTP Error 403: Forbidden",
   "HW Conformité Occitanie : HTTP Error 403: Forbidden",
   "HW RSSI national : HTTP Error 403: Forbidden",
+  "LI RSSI Toulouse : HTTP Error 429: Too Many Requests",
+  "LI ISO 27001 France : HTTP Error 429: Too Many Requests",
   "LI GRC remote : HTTP Error 429: Too Many Requests",
   "LI Sécurité applicative remote : HTTP Error 429: Too Many Requests"
  ],
  "offres": [
+  {
+   "date": "2027-01-01",
+   "source": "LI GRC Toulouse",
+   "titre": "Consultant(e) Sécurité des SI - GRC - Cybersécurité - Toulouse",
+   "lien": "https://fr.linkedin.com/jobs/view/consultant-e-s%C3%A9curit%C3%A9-des-si-grc-cybers%C3%A9curit%C3%A9-toulouse-at-sopra-steria-4447530681",
+   "entreprise": "Sopra Steria",
+   "extrait": "Sopra Steria · Colomiers",
+   "toulouse": true,
+   "remote": false,
+   "remuneration": null,
+   "score": 2
+  },
   {
    "date": "2026-12-31",
    "source": "LI AppSec remote",
